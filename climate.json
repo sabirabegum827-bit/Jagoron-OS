@@ -1,0 +1,151 @@
+{
+  "users": {
+    "Sabira": {
+      "eco_points": 25,
+      "lessons_completed": [
+        "Greenhouse Effect",
+        "Energy Conservation",
+        "Plastic Pollution",
+        "Global Warming"
+      ],
+      "quiz_score": 0,
+      "quiz_completed": false,
+      "eco_actions": {
+        "plastic_bottles": 20,
+        "idle_hours": 16.0,
+        "miles_driven": 20.0,
+        "food_waste": 200.0,
+        "temperature_records": [
+          {
+            "current": 30.0,
+            "reference": 28.0,
+            "difference": 2.0
+          },
+          {
+            "current": 30.0,
+            "reference": 28.0,
+            "difference": 2.0
+          }
+        ]
+      },
+      "password_hash": "674555ff2aa965ea1ab9a80ff49ffbae1a0e1614efc84d54231e167ab5e3d434"
+    },
+    "Asmeeta": {
+      "eco_points": 0,
+      "lessons_completed": [],
+      "quiz_score": 0,
+      "quiz_high_score": 0,
+      "quiz_completed": false,
+      "eco_actions": {
+        "plastic_bottles": 0,
+        "idle_hours": 0,
+        "miles_driven": 0,
+        "food_waste": 0,
+        "temperature_records": []
+      }
+    },
+    "Sumaiya": {
+      "eco_points": 5,
+      "lessons_completed": [
+        "Climate Change"
+      ],
+      "quiz_score": 0,
+      "quiz_high_score": 0,
+      "quiz_completed": false,
+      "eco_actions": {
+        "plastic_bottles": 0,
+        "idle_hours": 0,
+        "miles_driven": 3.0,
+        "food_waste": 0,
+        "temperature_records": []
+      }
+    },
+    "Sadia": {
+      "pwd": "sadia123",
+      "pts": 26,
+      "lessons": [
+        "Climate Change",
+        "Greenhouse Effect",
+        "Renewable Energy",
+        "Plastic Pollution"
+      ],
+      "high_score": 3,
+      "logs": [
+        {
+          "time": "2026-08-12 12:10",
+          "task": "Quiz",
+          "input": "3/3",
+          "answer": "Highscore: 3",
+          "pts": "+6"
+        },
+        {
+          "time": "2026-08-12 12:10",
+          "task": "Tracker: Plastic",
+          "input": "5.0",
+          "answer": "Used: 5. Switch to a reusable bottle.",
+          "pts": "+0"
+        },
+        {
+          "time": "2026-08-12 12:09",
+          "task": "Lesson: Plastic Pollution",
+          "input": "Read",
+          "answer": "Completed",
+          "pts": "+5"
+        },
+        {
+          "time": "2026-08-12 12:09",
+          "task": "Lesson: Renewable Energy",
+          "input": "Read",
+          "answer": "Completed",
+          "pts": "+5"
+        },
+        {
+          "time": "2026-08-12 12:09",
+          "task": "Lesson: Greenhouse Effect",
+          "input": "Read",
+          "answer": "Completed",
+          "pts": "+5"
+        },
+        {
+          "time": "2026-08-12 12:09",
+          "task": "Lesson: Climate Change",
+          "input": "Read",
+          "answer": "Completed",
+          "pts": "+5"
+        }
+      ]
+    },
+    "Resmi": {
+      "password_hash": "c9684cf66c46a31055de4180bb8014e309c7b1388756f2edde00febfa299616d",
+      "eco_points": 25,
+      "lessons_completed": [
+        "Climate Change",
+        "Greenhouse Effect",
+        "Global Warming",
+        "Plastic Pollution",
+        "Renewable Energy"
+      ],
+      "quiz_score": 0,
+      "quiz_high_score": 0,
+      "quiz_completed": false,
+      "eco_actions": {
+        "plastic_bottles": 6,
+        "idle_hours": 0,
+        "miles_driven": 30.0,
+        "food_waste": 60.0,
+        "temperature_records": [
+          {
+            "current": 30.0,
+            "reference": 29.0,
+            "difference": 1.0
+          },
+          {
+            "current": 30.0,
+            "reference": 29.0,
+            "difference": 1.0
+          }
+        ]
+      }
+    }
+  }
+}
